@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World Cup 2026 - Super Hub</title>
+<style>
+  body { margin: 0; padding: 0; background: #070913; color: #fff; font-family: sans-serif; text-align: center; background-image: radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px), radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px); background-size: 550px 550px, 350px 350px; background-position: 0 0, 40px 60px; animation: stars 60s linear infinite; }
+  @keyframes stars { from { background-position: 0 0, 40px 60px; } to { background-position: 550px 550px, 590px 610px; } }
+  .autor-box { background: linear-gradient(45deg, #ff007f, #7f00ff); padding: 15px; margin: 20px auto; width: 85%; border-radius: 10px; box-shadow: 0 0 15px #ff007f; font-weight: bold; font-size: 18px; text-shadow: 0 0 5px #fff; }
+  h1 { color: #00f0ff; text-shadow: 0 0 10px #00f0ff; margin: 20px 0; font-size: 26px; }
+  .sekcja { background: rgba(17, 20, 36, 0.9); border: 2px solid #00f0ff; border-radius: 12px; margin: 20px auto; padding: 20px; width: 85%; box-shadow: 0 0 10px rgba(0,240,255,0.2); backdrop-filter: blur(5px); }
+  h3 { margin: 0 0 15px 0; color: #00f0ff; font-size: 20px; border-bottom: 1px solid rgba(0,240,255,0.3); padding-bottom: 5px; }
+  input { width: 80%; padding: 8px; margin: 5px 0; background: #1b1f38; border: 1px solid #00f0ff; color: #fff; border-radius: 5px; text-align: center; }
+  button { background: #00f0ff; color: #000; border: none; padding: 10px 20px; font-weight: bold; border-radius: 5px; margin-top: 5px; width: 85%; transition: 0.2s; cursor: pointer; }
+  button:active { transform: scale(0.95); }
+  #wynik { font-size: 20px; color: #ff007f; font-weight: bold; margin-top: 10px; text-shadow: 0 0 5px #ff007f; }
+  ul { text-align: left; margin: 0; padding-left: 20px; }
+  li { margin: 10px 0; line-height: 1.5; font-size: 15px; }
+  .podswietlenie { color: #ffea00; font-weight: bold; }
+  .quiz-btn { background: #1b1f38; color: #00f0ff; border: 1px solid #00f0ff; margin: 5px; width: 42%; padding: 8px; }
+  #quiz-wynik { font-weight: bold; margin-top: 10px; }
+  #odliczanie { font-size: 22px; font-weight: bold; color: #ffea00; text-shadow: 0 0 5px #ffea00; letter-spacing: 1px; }
+</style>
+</head>
+<body>
+
+  <h1>&#9917; WORLD CUP 2026 SUPER HUB &#9917;</h1>
+  
+  <div class="autor-box">
+    PROJEKT WYKONANY PRZEZE MNIE!
+  </div>
+
+  <!-- LICZNIK -->
+  <div class="sekcja">
+    <h3>&#128336; Odliczanie do Świata Emocji (Mundial 2026)</h3>
+    <div id="odliczanie">Ładowanie licznika...</div>
+  </div>
+
+  <!-- SEKCJA 1: NOWE CIEKAWOSTKI DLA KIBICA -->
+  <div class="sekcja">
+    <h3>&#128293; Wielkie Ciekawostki o Turnieju 2026</h3>
+    <ul>
+      <li><span class="podswietlenie">Rekordowa liczba meczów:</span> Zamiast dotychczasowych 64 spotkań, na tym turnieju zobaczymy aż <span class="podswietlenie">104 mecze</span>! To oznacza prawie miesiąc ciągłego oglądania futbolu.</li>
+      <li><span class="podswietlenie">Gigantyczne odległości:</span> Turniej rozegra się w 16 miastach. Piłkarze będą musieli latać między Vancouver w Kanadzie, Nowym Jorkiem w USA a Mexico City w Meksyku, zmieniając strefy czasowe!</li>
+      <li><span class="podswietlenie">Brak tradycyjnych grup:</span> Z powodu 48 zespołów, awans do fazy pucharowej uzyskają nie tylko dwie najlepsze drużyny z każdej grupy, ale też 8 najlepszych zespołów z trzecich miejsc.</li>
+      <li><span class="podswietlenie">Stadiony przyszłości:</span> Większość meczów odbędzie się na gigantycznych stadionach do futbolu amerykańskiego, które na czas turnieju zostaną wyposażone w ultranowoczesne, naturalne murawy.</li>
+    </ul>
+  </div>
+
+  <!-- SEKCJA 2: NAJLEPSI STRZELCY W HISTORII -->
+  <div class="sekcja">
+    <h3>&#128053; Legendarni Strzelcy i Rekordy Goli</h3>
+    <ul>
+      <li><span class="podswietlenie">Miroslav Klose (Niemcy):</span> Absolutny król strzelców w historii Mistrzostw Świata. Zdobył łącznie aż <span class="podswietlenie">16 bramek</span> na czterech różnych turniejach!</li>
+      <li><span class="podswietlenie">Ronaldo Luis Nazario (Brazylia):</span> Legendarny "Il Fenomeno" ma na swoim koncie <span class="podswietlenie">15 goli</span>. Przez lata był postrachem wszystkich bramkarzy globu.</li>
+      <li><span class="podswietlenie">Gerd Müller (Niemcy):</span> Genialny napastnik, który strzelił <span class="podswietlenie">14 bramek</span>, potrzebując na to zaledwie dwóch turniejów!</li>
+      <li><span class="podswietlenie">Just Fontaine (Francja):</span> Rekordzista nie do pobicia. Strzelił aż <span class="podswietlenie">13 goli na jednym turnieju</span> w 1958 roku! Wyczyn absolutnie kosmiczny.</li>
+      <li><span class="podswietlenie">Kylian Mbappé i Leo Messi:</span> Mbappé ma już 12 goli, a Messi 13. Turniej w 2026 roku może być dla nich okazją do pobicia rekordu wszech czasów Miroslava Klose!</li>
+    </ul>
+  </div>
+
+  <!-- SEKCJA 3: NIEZWYKŁE STATYSTYKI MUNDIALI -->
+  <div class="sekcja">
+    <h3>&#128138; Niewiarygodne Fakty, o Których Nie Miałeś Pojęcia</h3>
+    <ul>
+      <li><span class="podswietlenie">Najszybszy gol:</span> Hakan Şükür z Turcji strzelił bramkę w <span class="podswietlenie">11. sekundzie</span> meczu przeciwko Korei Południowej w 2002 roku! Wyobrażasz sobie?</li>
+      <li><span class="podswietlenie">Najstarszy piłkarz:</span> Essam El-Hadary, bramkarz Egiptu, zagrał na Mundialu w Rosji mając aż <span class="podswietlenie">45 lat i 161 dni</span>! Z obrony rzutów karnych uczynił sztukę.</li>
+      <li><span class="podswietlenie">Najwięcej kartek:</span> Słynna "Bitwa o Norymbergę" w 2006 roku (mecz Portugalia - Holandia). Sędzia pokazał aż <span class="podswietlenie">16 żółtych i 4 czerwone kartki</span>! Na boisku trwała prawdziwa wojna.</li>
+      <li><span class="podswietlenie">Król trofeów:</span> Jedynym krajem, który grał na absolutnie każdym turnieju i wygrał puchar aż 5 razy, jest Brazylia.</li>
+    </ul>
+  </div>
+
+  <!-- SYMULATOR MECZU (ZGODNIE Z PROŚBĄ - SUPER I BEZ ZMIAN) -->
+  <div class="sekcja">
+    <h3>&#127918; Ekspresowy Symulator Meczu</h3>
+    <input type="text" id="druzyna1" placeholder="Wpisz pierwszą drużynę">
+    <input type="text" id="druzyna2" placeholder="Wpisz drugą drużynę">
+    <button onclick="symulujMecz()">LOSUJ WYNIK SPOTKANIA</button>
+    <div id="wynik">...</div>
+  </div>
+
+  <!-- INTERAKTYWNY QUIZ -->
+  <div class="sekcja">
+    <h3>&#129300; Quiz Kibica: Gdzie odbędzie się wielki finał?</h3>
+    <button class="quiz-btn" onclick="sprawdzQuiz(false)">Meksyk</button>
+    <button class="quiz-btn" onclick="sprawdzQuiz(true)">Nowy Jork</button>
+    <div id="quiz-wynik"></div>
+  </div>
+
+<script>
+  // Twój niezawodny symulator meczu
+  function symulujMecz() {
+    var d1 = document.getElementById('druzyna1').value || "Gospodarze";
+    var d2 = document.getElementById('druzyna2').value || "Goście";
+    var g1 = Math.floor(Math.random() * 5);
+    var g2 = Math.floor(Math.random() * 5);
+    document.getElementById('wynik').innerHTML = "&#127937; " + d1 + " " + g1 + " : " + g2 + " " + d2;
+  }
+
+  // Obsługa quizu
+  function sprawdzQuiz(poprawna) {
+    var qw = document.getElementById('quiz-wynik');
+    if(poprawna) {
+      qw.innerHTML = "<span style='color: #00ff00;'>&#10004; Dobrze! Finał odbędzie się na MetLife Stadium w Nowym Jorku (East Rutherford)!</span>";
+    } else {
+      qw.innerHTML = "<span style='color: #ff0000;'>&#10060; Zła odpowiedź. Spróbuj jeszcze raz!</span>";
+    }
+  }
+
+  // Odliczanie czasu na żywo do Mundialu 2026
+  function odliczaj() {
+    var dataMundialu = new Date("Jun 11, 2026 18:00:00").getTime();
+    var teraz = new Date().getTime();
+    var roznica = dataMundialu - teraz;
+    
+    var dni = Math.floor(roznica / (1000 * 60 * 60 * 24));
+    var godziny = Math.floor((roznica % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var minuty = Math.floor((roznica % (1000 * 60 * 60)) / (1000 * 60));
+    var sekundy = Math.floor((roznica % (1000 * 60)) / 1000);
+    
+    document.getElementById("odliczanie").innerHTML = dni + " dni " + godziny + "g " + minuty + "m " + sekundy + "s";
+  }
+  setInterval(odliczaj, 1000);
+  odliczaj();
+</script>
+
+</body>
+</html>
